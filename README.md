@@ -1,12 +1,12 @@
-# ✈️ Airline Operations Analytics
+# Airline Operations Analytics | Data Analysis & Business Intelligence
 
-An end-to-end data analytics project exploring U.S. domestic airline operations during 2023 using Power BI and data from the Bureau of Transportation Statistics (BTS).
+An end-to-end data analysis project exploring U.S. domestic airline operations during 2023 using data from the Bureau of Transportation Statistics (BTS).
 
-The project transforms raw flight data into a structured analytical data model and an interactive dashboard designed to explore flight performance, delays, cancellations, airlines, airports, routes, and aircraft.
+The project covers data extraction and cleaning using Python, data preparation, dimensional modeling, and interactive dashboard development using Power BI to explore flight performance, delays, cancellations, airlines, airports, routes, and aircraft.
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 
 Airline operations generate large amounts of data every day. Analyzing this data helps identify operational inefficiencies, understand flight delays, and evaluate airline performance.
 
@@ -23,7 +23,7 @@ This project focuses on analyzing U.S. domestic flight operations throughout 202
 
 ---
 
-## 📊 Dataset
+## Dataset
 
 **Source:** [Bureau of Transportation Statistics (BTS)](https://www.transtats.bts.gov/)
 
@@ -44,7 +44,22 @@ The project includes raw flight records and cleaned analytical datasets.
 
 ---
 
-## 🏗️ Data Modeling
+## Data Preparation
+
+Python was used for data extraction and cleaning as part of the initial preparation process.
+
+The workflow includes:
+
+- Extracting flight data and collecting additional aircraft information.
+- Cleaning and preparing the extracted datasets.
+- Organizing the data into structured CSV files.
+- Preparing the datasets for dimensional modeling and Power BI analysis.
+
+The extraction and cleaning code is available in the `Cleaning` folder.
+
+---
+
+## Data Modeling
 
 The project uses a dimensional data model with a central fact table connected to multiple dimension tables.
 
@@ -56,7 +71,7 @@ The model separates operational measurements from descriptive attributes, making
 
 ---
 
-## 📈 Power BI Dashboard
+## Power BI Dashboard
 
 The dashboard provides interactive analysis across multiple areas of airline operations.
 
@@ -80,7 +95,7 @@ The dashboard provides interactive analysis across multiple areas of airline ope
 
 ---
 
-## 🔍 Key Analytical Areas
+## Key Analytical Areas
 
 The dashboard explores the following areas:
 
@@ -93,18 +108,23 @@ The dashboard explores the following areas:
 
 ---
 
-## 🛠️ Tools & Technologies
+## Tools & Technologies
 
-- **Power BI:** Interactive dashboards and data visualization.
-- **Power Query:** Data cleaning and transformation.
-- **CSV:** Raw and cleaned data storage.
-- **Dimensional Modeling:** Structured analytical data model.
-- **Git & GitHub:** Version control and project documentation.
-- **Git LFS:** Storage of large dataset files.
+| Tool | Purpose |
+|---|---|
+| Python | Data extraction and cleaning |
+| Pandas | Data manipulation and preparation |
+| Requests | Retrieving external data |
+| Power BI | Interactive dashboards and data visualization |
+| Power Query | Data transformation |
+| CSV | Raw and cleaned data storage |
+| Dimensional Modeling | Structured analytical data model |
+| Git & GitHub | Version control and project documentation |
+| Git LFS | Storage of large dataset files |
 
 ---
 
-## 📁 Repository Structure
+## Repository Structure
 
 ```text
 Airline-Operations-Analytics/
@@ -116,6 +136,9 @@ Airline-Operations-Analytics/
 │   ├── Dim_Date.csv
 │   ├── Dim_Route.csv
 │   └── Fact_Flights.csv
+│
+├── Cleaning/
+│   └── Airline_Data_Extraction_and_Cleaning.ipynb
 │
 ├── Dashboard/
 │   └── Dashboard.pbix
@@ -135,21 +158,24 @@ Airline-Operations-Analytics/
 
 ---
 
-## 🎯 Project Outcome
+## Project Outcome
 
-This project demonstrates an end-to-end analytical workflow, starting with raw flight data, transforming it into structured datasets, building a dimensional data model, and developing an interactive Power BI dashboard.
+This project demonstrates a complete data analysis workflow, starting with data extraction and cleaning using Python, organizing the data into structured datasets, building a dimensional data model, and developing an interactive Power BI dashboard.
 
-It provides a practical example of using business intelligence techniques to explore real-world airline operational data.
+It showcases practical experience in data preparation, data analysis, dimensional modeling, and business intelligence reporting using real-world airline operational data.
 
 ---
+
 ## Author
 
 **Fares Mohamed**
 
-Aspiring Data Analytics & Business Intelligence
+Computer Science Student | Data Analysis & Business Intelligence
+
+Interested in exploring data, discovering patterns, and transforming raw datasets into meaningful insights through analytical tools and visualization.
 
 - GitHub: [@FaresAlawany](https://github.com/FaresAlawany)
-- LinkedIn: [Fares Mohamed](https://linkedin.com/in/faresalawany/)
+- LinkedIn: [Fares Mohamed](https://www.linkedin.com/in/faresalawany/)
 
 ---
 
