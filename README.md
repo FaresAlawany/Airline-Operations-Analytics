@@ -142,7 +142,15 @@ This project demonstrates an end-to-end analytical workflow, starting with raw f
 It provides a practical example of using business intelligence techniques to explore real-world airline operational data.
 
 ---
+## Author
 
-**Author:** Fares Mohamed
+**Fares Mohamed**
 
-**GitHub:** [FaresAlawany](https://github.com/FaresAlawany)
+Aspiring Data Analytics & Business Intelligence
+
+- GitHub: [@FaresAlawany](https://github.com/FaresAlawany)
+- LinkedIn: [Fares Mohamed](https://linkedin.com/in/faresalawany/)
+
+---
+
+If you find this project useful, feel free to star the repository!
